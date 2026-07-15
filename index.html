@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Neon Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        
+        <!-- Title Screen -->
+        <div id="title-screen" class="screen active">
+            <h1 class="game-title">NEON RUNNER</h1>
+            <p class="subtitle">Dodge the obstacles!</p>
+            <button id="start-btn" class="btn primary">START GAME</button>
+            <button id="instructions-btn" class="btn secondary">HOW TO PLAY</button>
+            <div class="high-score-display">
+                <span>🏆 High Score: </span>
+                <span id="title-high-score">0</span>
+            </div>
+        </div>
+        
+        <!-- Instructions Screen -->
+        <div id="instructions-screen" class="screen">
+            <h2>HOW TO PLAY</h2>
+            <div class="instructions-content">
+                <p><strong>Desktop:</strong></p>
+                <p>⬆️ Arrow Up or W - Jump</p>
+                <p>⬇️ Arrow Down or S - Fast Fall</p>
+                <p>P - Pause</p>
+                <br>
+                <p><strong>Mobile:</strong></p>
+                <p>👆 Tap top half - Jump</p>
+                <p>👆 Tap bottom half - Fast Fall</p>
+                <br>
+                <p>Dodge the red obstacles!</p>
+                <p>Survive as long as possible!</p>
+            </div>
+            <button id="back-btn" class="btn secondary">BACK</button>
+        </div>
+        
+        <!-- HUD -->
+        <div id="hud" class="hidden">
+            <div class="score-container">
+                <span class="score-label">SCORE</span>
+                <span id="current-score">0</span>
+            </div>
+            <button id="pause-btn" class="btn-icon">⏸️</button>
+        </div>
+        
+        <!-- Pause Screen -->
+        <div id="pause-screen" class="screen">
+            <h2>PAUSED</h2>
+            <button id="resume-btn" class="btn primary">RESUME</button>
+            <button id="restart-btn-pause" class="btn secondary">RESTART</button>
+            <button id="quit-btn" class="btn secondary">QUIT</button>
+        </div>
+        
+        <!-- Game Over Screen -->
+        <div id="gameover-screen" class="screen">
+            <h2 class="gameover-title">GAME OVER</h2>
+            <div class="score-summary">
+                <p>Score: <span id="final-score">0</span></p>
+                <p>Best: <span id="best-score">0</span></p>
+                <p id="new-record" class="new-record hidden">🎉 NEW RECORD! 🎉</p>
+            </div>
+            <button id="restart-btn" class="btn primary">PLAY AGAIN</button>
+            <button id="menu-btn" class="btn secondary">MAIN MENU</button>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
